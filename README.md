@@ -3,11 +3,14 @@
 Independent contributor focused on **community game localization**, **QoL patches**, and **cross-platform mods** (Desktop & Android).
 
 #### Supported Languages
+- Brazilian Portuguese (`pt-BR`)
 - English (`en`)
 - Indonesian (`id`)
-- Russian (`ru`)
-- Spanish (`es`)
 - Japanese (`ja`)
+- Korean (`ko`)
+- Russian (`ru`)
+- Simplified Chinese (`zh-CN`)
+- Spanish (`es`)
 - Thai (`th`)
 - Vietnamese (`vi`)
 
