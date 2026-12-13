@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi, I'm Dmitry Volkov (Дмитрий Волков)
 
-<!--
-**Dvolkov-work/Dvolkov-work** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent contributor focused on **community game localization**, **QoL patches**, and **cross-platform mods** (Desktop & Android).
 
-Here are some ideas to get you started:
+#### Supported Languages
+- English (`en`)
+- Indonesian (`id`)
+- Russian (`ru`)
+- Spanish (`es`)
+- Japanese (`ja`)
+- Thai (`th`)
+- Vietnamese (`vi`)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### What to Expect Here
+- Clean, plug-and-play translation packs
+- Cross-platform support where possible
+- Bug reports & community feedback are always welcome
